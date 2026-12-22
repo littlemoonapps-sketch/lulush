@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lulush</title>
+<base href="/lulush/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Calm sounds for calmer nights.">
+<meta name="theme-color" content="#07143F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lulush">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon-48.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+html,body{height:100%;margin:0;background:#07143F;overscroll-behavior:none}
+body{overflow:hidden;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input{-webkit-user-select:text;user-select:text}
+#root{display:flex;height:100%;flex:1}
+</style>
+<link rel="icon" href="/lulush/favicon.ico" /></head>
+<body>
+<noscript>Lulush needs JavaScript.</noscript>
+<div id="root"></div>
+<script>
+if ('serviceWorker' in navigator) addEventListener('load', function () { navigator.serviceWorker.register('sw.js'); });
+</script>
+<script src="/lulush/_expo/static/js/web/entry-11a17b6d99e184251f31ac3263ae9b44.js" defer></script>
+</body>
+</html>
